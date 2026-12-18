@@ -9,22 +9,22 @@
 <body>
     <header>
         <h1>🍓 Frutería - Gestión de elementos (jQuery)</h1>
-        <a href="../index.html">Volver al inicio</a>
+        <nav aria-label="Navegaci&oacute;n principal"><a href="../index.html">Volver al inicio</a></nav>
     </header>
 
     <main>
-        <form id="formulario">
+        <form id="formulario" aria-label="Controles de la fruter&iacute;a">
             <label for="color">Color de los elementos:</label>
-            <input type="color" id="color" value="#3aa76d">
+            <input type="color" id="color" value="#1f7a4d">
             <button type="button" id="anadir" class="boton">Añadir fruta</button>
-            <button type="button" id="resetear" class="boton secundario">Resetear</button>
+            <button type="button" id="resetear" aria-label="Resetear la lista de frutas" class="boton secundario">Resetear</button>
             <span id="contador" aria-live="polite"></span>
         </form>
 
-        <ul id="lista"></ul>
+        <ul id="lista" aria-label="Lista de frutas"></ul>
     </main>
 
-    <footer>Práctica 8 - Antonio Castaño Barril</footer>
+    <footer>Práctica 9 - Antonio Castaño Barril</footer>
 
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="script.js"></script>

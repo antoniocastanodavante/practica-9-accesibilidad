@@ -2,15 +2,15 @@
 :root {
     --h: 145;
     --s: 55%;
-    --color-elemento: #3aa76d;
+    --color-elemento: #1f7a4d;
     --texto-elemento: #ffffff;
 
     --fondo: hsl(var(--h) var(--s) 96%);
     --fondo-cabecera: hsl(var(--h) var(--s) 22%);
     --fondo-panel: hsl(var(--h) var(--s) 90%);
     --borde: hsl(var(--h) var(--s) 75%);
-    --acento: hsl(var(--h) var(--s) 35%);
-    --acento-hover: hsl(var(--h) var(--s) 28%);
+    --acento: hsl(var(--h) var(--s) 26%);
+    --acento-hover: hsl(var(--h) var(--s) 20%);
     --texto: hsl(var(--h) 30% 15%);
 }
 

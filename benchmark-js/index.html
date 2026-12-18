@@ -9,16 +9,17 @@
 <body>
     <header>
         <h1>⚡ Human Benchmark (JavaScript)</h1>
-        <a href="../index.html">Volver al inicio</a>
+        <nav aria-label="Navegaci&oacute;n principal"><a href="../index.html">Volver al inicio</a></nav>
     </header>
 
+    <main>
     <div id="pantalla" class="inicial" role="button" tabindex="0" aria-live="assertive">
         <div id="icono">⚡</div>
-        <h2 id="titulo">Test de tiempo de reacción</h2>
+        <p id="titulo">Test de tiempo de reacción</p>
         <p id="texto">Cuando la pantalla se ponga roja, pulsa lo más rápido que puedas.<br>Pulsa para empezar.</p>
     </div>
 
-    <section id="estadisticas">
+    <section id="estadisticas" aria-label="Estad&iacute;sticas">
         <div class="tarjeta"><span>Último</span><strong id="ultimo">-</strong></div>
         <div class="tarjeta"><span>Mejor</span><strong id="mejor">-</strong></div>
         <div class="tarjeta"><span>Media</span><strong id="media">-</strong></div>
@@ -26,9 +27,10 @@
     </section>
 
     <section id="historial">
-        <h3>Últimos tiempos</h3>
+        <h2>Últimos tiempos</h2>
         <ol id="tiempos"></ol>
     </section>
+    </main>
 
     <script src="script.js"></script>
 </body>

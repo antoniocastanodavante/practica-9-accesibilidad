@@ -37,14 +37,14 @@ header a { color: #ffffff; }
 #pantalla:focus-visible { outline: 4px solid #ffd60a; outline-offset: -8px; }
 
 #icono { font-size: 5rem; line-height: 1; }
-#titulo { font-size: 3rem; margin: 16px 0 8px; }
+#titulo { font-size: 3rem; font-weight: 700; margin: 16px 0 8px; }
 #texto { font-size: 1.3rem; margin: 0; }
 
 /* Estados */
-.inicial, .resultado { background: #2b87d1; }
+.inicial, .resultado { background: #17609c; }
 .esperando { background: #1f4f99; }
 .rojo { background: #ce2636; }
-.pronto { background: #e07a00; }
+.pronto { background: #a84f00; }
 
 /* Estadísticas */
 #estadisticas {

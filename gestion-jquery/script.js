@@ -13,7 +13,7 @@ $(function () {
     ];
 
     // Estado inicial
-    const COLOR_INICIAL = "#3aa76d";
+    const COLOR_INICIAL = "#1f7a4d";
     const ELEMENTOS_INICIALES = [0, 1, 2, 3];
 
     const $lista = $("#lista");
@@ -31,7 +31,7 @@ $(function () {
     // Crea el <li> de un elemento
     function crearElemento(fruta) {
         const $li = $("<li>").addClass("elemento").hide();
-        $("<img>").attr({ src: fruta.img, alt: fruta.nombre }).appendTo($li);
+        $("<img>").attr({ src: fruta.img, alt: "" }).appendTo($li);
         $("<h2>").text(fruta.nombre).appendTo($li);
         $("<div>").addClass("botones")
             .append($("<button>").attr("type", "button").addClass("cambiar").text("Cambiar"))
@@ -70,11 +70,11 @@ $(function () {
 
     // Texto blanco o negro según lo claro que sea el fondo
     function colorTexto(hex) {
-        const r = parseInt(hex.substr(1, 2), 16);
-        const g = parseInt(hex.substr(3, 2), 16);
-        const b = parseInt(hex.substr(5, 2), 16);
-        const luminancia = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-        return luminancia > 0.6 ? "#1a1a1a" : "#ffffff";
+        const n = parseInt(hex.slice(1), 16);
+        const canal = function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); };
+        const L = 0.2126 * canal((n >> 16) & 255) + 0.7152 * canal((n >> 8) & 255) + 0.0722 * canal(n & 255);
+        // Se elige el texto (blanco u oscuro) con mas contraste segun WCAG
+        return (1.05 / (L + 0.05)) >= ((L + 0.05) / 0.0603) ? "#ffffff" : "#1a1a1a";
     }
 
     // Aplica el color a los elementos y los tonos a toda la página (extra)
@@ -122,7 +122,7 @@ $(function () {
         const fruta = frutaAlAzar(actual);
         const $img = $li.find("img");
         $img.fadeOut(150, function () {
-            $img.attr({ src: fruta.img, alt: fruta.nombre }).fadeIn(150);
+            $img.attr({ src: fruta.img, alt: "" }).fadeIn(150);
             $li.find("h2").text(fruta.nombre);
         });
     });
