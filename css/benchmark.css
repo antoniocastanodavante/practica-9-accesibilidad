@@ -1,0 +1,74 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: #f0f3f8;
+    color: #1d2433;
+}
+
+header {
+    background: #1d2433;
+    color: #ffffff;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+header h1 { margin: 0; font-size: 1.4rem; }
+header a { color: #ffffff; }
+
+/* Zona que se pulsa */
+#pantalla {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    cursor: pointer;
+    user-select: none;
+    color: #ffffff;
+    transition: background-color 0.15s;
+}
+#pantalla:focus-visible { outline: 4px solid #ffd60a; outline-offset: -8px; }
+
+#icono { font-size: 5rem; line-height: 1; }
+#titulo { font-size: 3rem; margin: 16px 0 8px; }
+#texto { font-size: 1.3rem; margin: 0; }
+
+/* Estados */
+.inicial, .resultado { background: #2b87d1; }
+.esperando { background: #1f4f99; }
+.rojo { background: #ce2636; }
+.pronto { background: #e07a00; }
+
+/* Estadísticas */
+#estadisticas {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+}
+.tarjeta {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+.tarjeta span { display: block; font-size: 0.9rem; color: #5a6478; }
+.tarjeta strong { font-size: 1.8rem; }
+
+#historial {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 0 20px;
+}
+#historial ol { display: flex; flex-wrap: wrap; gap: 8px; padding-left: 20px; }
+#historial li { background: #ffffff; border-radius: 8px; padding: 4px 10px; margin-right: 18px; }

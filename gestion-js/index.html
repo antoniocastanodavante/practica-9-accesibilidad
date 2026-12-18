@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frutería - Gestión de elementos (JavaScript)</title>
+    <link rel="stylesheet" href="../css/gestion.css">
+</head>
+<body>
+    <header>
+        <h1>🍓 Frutería - Gestión de elementos (JavaScript)</h1>
+        <a href="../index.html">Volver al inicio</a>
+    </header>
+
+    <main>
+        <form id="formulario">
+            <label for="color">Color de los elementos:</label>
+            <input type="color" id="color" value="#3aa76d">
+            <button type="button" id="anadir" class="boton">Añadir fruta</button>
+            <button type="button" id="resetear" class="boton secundario">Resetear</button>
+            <span id="contador" aria-live="polite"></span>
+        </form>
+
+        <ul id="lista"></ul>
+    </main>
+
+    <footer>Práctica 8 - Antonio Castaño Barril</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

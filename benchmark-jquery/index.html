@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Benchmark - Tiempo de reacción (jQuery)</title>
+    <link rel="stylesheet" href="../css/benchmark.css">
+</head>
+<body>
+    <header>
+        <h1>⚡ Human Benchmark (jQuery)</h1>
+        <a href="../index.html">Volver al inicio</a>
+    </header>
+
+    <div id="pantalla" class="inicial" role="button" tabindex="0" aria-live="assertive">
+        <div id="icono">⚡</div>
+        <h2 id="titulo">Test de tiempo de reacción</h2>
+        <p id="texto">Cuando la pantalla se ponga roja, pulsa lo más rápido que puedas.<br>Pulsa para empezar.</p>
+    </div>
+
+    <section id="estadisticas">
+        <div class="tarjeta"><span>Último</span><strong id="ultimo">-</strong></div>
+        <div class="tarjeta"><span>Mejor</span><strong id="mejor">-</strong></div>
+        <div class="tarjeta"><span>Media</span><strong id="media">-</strong></div>
+        <div class="tarjeta"><span>Intentos</span><strong id="intentos">0</strong></div>
+    </section>
+
+    <section id="historial">
+        <h3>Últimos tiempos</h3>
+        <ol id="tiempos"></ol>
+    </section>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

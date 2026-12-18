@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio Práctica 8</title>
+    <style>
+        body {
+            background-color: #292929;
+            padding: 8px;
+            margin: 0;
+            color: white;
+            text-align: center;
+            font-family: system-ui, sans-serif;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 1fr 1fr;
+            height: calc(100vh - 110px);
+            gap: 5px;
+        }
+        .grid-item {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 24px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+        .grid-item:hover,
+        .grid-item:focus-visible {
+            filter: brightness(120%);
+            transition: all ease 0.5s;
+            outline: 3px solid white;
+        }
+        .red { background-color: rgb(172, 8, 8); }
+        .blue { background-color: rgb(16, 16, 170); }
+        .green { background-color: rgb(2, 146, 2); }
+        .violet { background-color: rgb(162, 7, 162); }
+    </style>
+</head>
+<body>
+    <h1>Práctica 8 - Antonio Castaño Barril</h1>
+    <div class="grid-container">
+        <a href="gestion-js/index.html" class="red grid-item">Gestión elementos JS</a>
+        <a href="gestion-jquery/index.html" class="grid-item blue">Gestión elementos JQuery</a>
+        <a href="benchmark-js/index.html" class="grid-item green">Human Benchmark JS</a>
+        <a href="benchmark-jquery/index.html" class="grid-item violet">Human Benchmark JQuery</a>
+    </div>
+</body>
+</html>

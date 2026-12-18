@@ -1,0 +1,141 @@
+/* Tonos de la página: se calculan a partir del color elegido (--h, --s) */
+:root {
+    --h: 145;
+    --s: 55%;
+    --color-elemento: #3aa76d;
+    --texto-elemento: #ffffff;
+
+    --fondo: hsl(var(--h) var(--s) 96%);
+    --fondo-cabecera: hsl(var(--h) var(--s) 22%);
+    --fondo-panel: hsl(var(--h) var(--s) 90%);
+    --borde: hsl(var(--h) var(--s) 75%);
+    --acento: hsl(var(--h) var(--s) 35%);
+    --acento-hover: hsl(var(--h) var(--s) 28%);
+    --texto: hsl(var(--h) 30% 15%);
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    transition: background-color 0.4s;
+}
+
+header {
+    background: var(--fondo-cabecera);
+    color: #ffffff;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    transition: background-color 0.4s;
+}
+
+header h1 { margin: 0; font-size: 1.6rem; }
+header a { color: #ffffff; }
+
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+/* Formulario */
+#formulario {
+    background: var(--fondo-panel);
+    border: 2px solid var(--borde);
+    border-radius: 14px;
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 26px;
+    transition: background-color 0.4s, border-color 0.4s;
+}
+
+#formulario label { font-weight: 600; }
+
+#color {
+    width: 56px;
+    height: 40px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.boton {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    background: var(--acento);
+    color: #ffffff;
+    transition: background-color 0.2s, transform 0.1s;
+}
+.boton:hover { background: var(--acento-hover); }
+.boton:active { transform: scale(0.96); }
+.boton:focus-visible { outline: 3px solid var(--texto); outline-offset: 2px; }
+
+.boton.secundario {
+    background: transparent;
+    color: var(--acento);
+    border: 2px solid var(--acento);
+}
+.boton.secundario:hover { background: var(--fondo); }
+
+#contador { margin-left: auto; font-weight: 600; }
+
+/* Lista de elementos */
+#lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.elemento {
+    background: var(--color-elemento);
+    color: var(--texto-elemento);
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 6px 14px hsl(var(--h) 30% 20% / 0.25);
+    transition: background-color 0.4s, transform 0.2s;
+}
+.elemento:hover { transform: translateY(-4px); }
+
+.elemento img {
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 0 auto 8px;
+}
+
+.elemento h2 { margin: 6px 0 12px; font-size: 1.2rem; }
+
+.elemento .botones { display: flex; gap: 8px; justify-content: center; }
+
+.elemento button {
+    border: 2px solid currentColor;
+    background: transparent;
+    color: inherit;
+    border-radius: 8px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+.elemento button:hover { background: rgba(255, 255, 255, 0.25); }
+.elemento button:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+
+.vacio { text-align: center; font-style: italic; }
+
+footer { text-align: center; padding: 20px; opacity: 0.8; }
